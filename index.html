@@ -288,12 +288,13 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .ev.soon{border-style:dashed}
 .ev h3 a{color:inherit;text-decoration:none}.ev h3 a:hover{color:var(--teal-ink)}
 .ev .evlink{margin-top:auto;padding-top:8px;font-size:13.5px;font-weight:700;color:var(--teal-ink);text-decoration:none}.ev .evlink:hover{text-decoration:underline}
-.mediagrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,560px));justify-content:center;gap:20px;margin-top:8px}
+.mediagrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));max-width:1100px;margin-left:auto;margin-right:auto;gap:20px;margin-top:8px}
 .mcard{display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--red);border-radius:16px;padding:26px 28px;text-decoration:none;color:var(--navy);box-shadow:0 12px 30px rgba(50,54,92,.07);transition:box-shadow .2s,transform .2s}
 .mcard:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(50,54,92,.12)}
 .mcard .pub{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
 .mcard .mh{font-family:"Libre Caslon Text",serif;font-size:clamp(20px,2.4vw,25px);line-height:1.3}
-.mcard .mlink{font-size:14px;font-weight:700;color:var(--teal-ink)}
+.mcard .mby{font-size:14px;color:var(--muted,#5b5f7a)}
+.mcard .mlink{margin-top:auto;font-size:14px;font-weight:700;color:var(--teal-ink)}
 .ev.soon .when{color:var(--red)}
 @media(max-width:1100px){.festlist{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:760px){.festlist{grid-template-columns:1fr 1fr}}
@@ -665,6 +666,12 @@ footer .social{display:flex;gap:16px;flex-wrap:wrap}
         <span class="pub">BW People</span>
         <span class="mh">Inside How Leaders Influence: the book that treats influence as a strategic capability</span>
         <span class="mlink">Read the article ↗</span>
+      </a>
+      <a class="mcard" href="https://www.sightsinplus.com/book-review/book-review-how-leaders-influence-by-harjeet-khanduja/" target="_blank" rel="noopener">
+        <span class="pub">Sights In Plus · Book review</span>
+        <span class="mh">Book Review: How Leaders Influence by Harjeet Khanduja</span>
+        <span class="mby">By Romesh Srivastava · 5 December 2026</span>
+        <span class="mlink">Read the review ↗</span>
       </a>
     </div>
   </div>
