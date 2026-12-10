@@ -296,6 +296,13 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .mcard .mby{font-size:14px;color:var(--muted,#5b5f7a)}
 .mcard .mlink{margin-top:auto;font-size:14px;font-weight:700;color:var(--teal-ink)}
 .ev.soon .when{color:var(--red)}
+.moments{margin-top:72px}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-top:28px}
+.gal:has(figure:only-child){grid-template-columns:minmax(0,880px);justify-content:center}
+.gal figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(50,54,92,.08)}
+.gal img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.gal figcaption{padding:14px 18px;font-size:14px;color:var(--ink-2)}
+.gal figcaption b{display:block;color:var(--navy);font-size:15.5px;margin-bottom:2px}
 .live{display:grid;grid-template-columns:220px 1fr auto;gap:24px;align-items:center;margin-top:20px;background:var(--navy);color:#fff;border-radius:16px;padding:24px 28px;text-decoration:none;transition:transform .2s,box-shadow .2s}
 .live:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(50,54,92,.25)}
 .live .lmeta{display:flex;flex-direction:column;gap:8px}
@@ -390,6 +397,7 @@ footer .social{display:flex;gap:16px;flex-wrap:wrap}
       <a href="#praise">Praise</a>
       <a href="#author">Author</a>
       <a href="#media">Media</a>
+      <a href="#photos">Photos</a>
       <a href="#festivals">Events</a>
       <a href="#buy" class="btn btn-red" id="navbuy" data-buy="amazon" target="_blank" rel="noopener">Buy now</a>
     </div>
@@ -808,6 +816,17 @@ footer .social{display:flex;gap:16px;flex-wrap:wrap}
         <div class="lbody"><h3>How to Break the Glass Ceiling and Grow Faster</h3><p>Why capable professionals stall mid career, and practical ways to build visibility, sponsors and executive presence. Drawn from How Leaders Influence.</p></div>
         <span class="lcta">Register on SpeakIn ↗</span>
       </a>
+    </div>
+
+    <div class="moments" id="photos">
+      <div class="center">
+        <div class="eyebrow">Moments</div>
+        <h2>From the road</h2>
+        <p class="lead">Conversations on influence, from festival stages and beyond.</p>
+      </div>
+      <div class="gal">
+        <figure><img src="photo-oclf-nagpur.jpg" alt="Harjeet Khanduja speaking at the Orange City Literature Festival, Nagpur" loading="lazy" width="1600" height="1065"><figcaption><b>Orange City Literature Festival</b> Nagpur · November 2026</figcaption></figure>
+      </div>
     </div>
 
     <div class="slider">
