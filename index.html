@@ -296,6 +296,15 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .mcard .mby{font-size:14px;color:var(--muted,#5b5f7a)}
 .mcard .mlink{margin-top:auto;font-size:14px;font-weight:700;color:var(--teal-ink)}
 .ev.soon .when{color:var(--red)}
+.live{display:grid;grid-template-columns:220px 1fr auto;gap:24px;align-items:center;margin-top:20px;background:var(--navy);color:#fff;border-radius:16px;padding:24px 28px;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.live:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(50,54,92,.25)}
+.live .lmeta{display:flex;flex-direction:column;gap:8px}
+.live .ltag{align-self:flex-start;background:var(--red);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;border-radius:6px;padding:4px 9px}
+.live .lwhen{font-size:14px;color:#cfd3ea;line-height:1.5}
+.live h3{font-size:22px;color:#fff;margin:0 0 6px}
+.live p{margin:0;font-size:15px;color:#dde0f0;line-height:1.55}
+.live .lcta{background:#fff;color:var(--navy);font-weight:700;font-size:14.5px;border-radius:10px;padding:12px 18px;white-space:nowrap}
+@media(max-width:860px){.live{grid-template-columns:1fr;gap:14px}.live .lcta{justify-self:start}}
 @media(max-width:1100px){.festlist{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:760px){.festlist{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.festlist{grid-template-columns:1fr}}
@@ -794,6 +803,11 @@ footer .social{display:flex;gap:16px;flex-wrap:wrap}
         <div class="ev"><div class="when">January 2027</div><h3>Vadodara Literature Festival</h3><div class="where">Vadodara · 20 to 22 January</div></div>
         <div class="ev"><div class="when">February 2027</div><h3><a href="https://dibrulitfest.com" target="_blank" rel="noopener">Dibrugarh University International Literature Festival</a></h3><div class="where">Dibrugarh · 17 to 20 February</div><a class="evlink" href="https://dibrulitfest.com" target="_blank" rel="noopener">Festival website ↗</a></div>
       </div>
+      <a class="live" href="https://www.speakin.co/LiveLearningDetails/how-to-break-the-glass-ceiling-and-grow-faster.html" target="_blank" rel="noopener">
+        <div class="lmeta"><span class="ltag">Live online session</span><span class="lwhen">25 March 2027 · 3:00 PM · About 1 hour · on SpeakIn</span></div>
+        <div class="lbody"><h3>How to Break the Glass Ceiling and Grow Faster</h3><p>Why capable professionals stall mid career, and practical ways to build visibility, sponsors and executive presence. Drawn from How Leaders Influence.</p></div>
+        <span class="lcta">Register on SpeakIn ↗</span>
+      </a>
     </div>
 
     <div class="slider">
