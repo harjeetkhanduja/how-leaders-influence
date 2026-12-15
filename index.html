@@ -317,6 +317,15 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .gal img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 .gal figcaption{padding:14px 18px;font-size:14px;color:var(--ink-2)}
 .gal figcaption b{display:block;color:var(--navy);font-size:15.5px;margin-bottom:2px}
+.world{margin-top:64px}
+.stores{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:26px}
+.store{display:flex;flex-direction:column;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 12px;text-decoration:none;text-align:center;transition:transform .2s,box-shadow .2s,border-color .2s}
+.store:hover{transform:translateY(-2px);border-color:var(--teal);box-shadow:0 12px 28px rgba(50,54,92,.12)}
+.store .flag{font-size:34px;line-height:1}
+.store .cn{font-weight:700;color:var(--navy);font-size:15.5px}
+.store .st{font-size:13.5px;font-weight:600;color:var(--teal-ink)}
+@media(max-width:900px){.stores{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:520px){.stores{grid-template-columns:1fr 1fr}}
 .live{display:grid;grid-template-columns:220px 1fr auto;gap:24px;align-items:center;margin-top:20px;background:var(--navy);color:#fff;border-radius:16px;padding:24px 28px;text-decoration:none;transition:transform .2s,box-shadow .2s}
 .live:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(50,54,92,.25)}
 .live .lmeta{display:flex;flex-direction:column;gap:8px}
@@ -901,6 +910,15 @@ footer .social{display:flex;gap:16px;flex-wrap:wrap}
           <a class="btn btn-navy" data-buy="flipkart" href="#" target="_blank" rel="noopener">Buy on Flipkart</a>
         </div>
       </div>
+    </div>
+
+    <div class="world" id="worldwide">
+      <div class="center">
+        <div class="eyebrow">Now available worldwide</div>
+        <h2>Order from your country</h2>
+        <p class="lead">How Leaders Influence is now on Amazon in India, the United States, the United Kingdom, Europe and Canada. Hardcover · ISBN 978 81 6977 235 8</p>
+      </div>
+      <div class="stores"><a class="store" href="https://www.amazon.in/dp/B0HS3DFRGT?tag=hkhanduja-21" target="_blank" rel="noopener"><span class="flag">🇮🇳</span><span class="cn">India</span><span class="st">Amazon.in ↗</span></a><a class="store" href="https://www.amazon.com/dp/B0HS3DFRGT" target="_blank" rel="noopener"><span class="flag">🇺🇸</span><span class="cn">United States</span><span class="st">Amazon.com ↗</span></a><a class="store" href="https://www.amazon.co.uk/dp/B0HS3DFRGT" target="_blank" rel="noopener"><span class="flag">🇬🇧</span><span class="cn">United Kingdom</span><span class="st">Amazon.co.uk ↗</span></a><a class="store" href="https://www.amazon.de/dp/B0HS3DFRGT" target="_blank" rel="noopener"><span class="flag">🇪🇺</span><span class="cn">Europe</span><span class="st">Amazon.de ↗</span></a><a class="store" href="https://www.amazon.ca/dp/B0HS3DFRGT" target="_blank" rel="noopener"><span class="flag">🇨🇦</span><span class="cn">Canada</span><span class="st">Amazon.ca ↗</span></a></div>
     </div>
 
     <div class="notify">
